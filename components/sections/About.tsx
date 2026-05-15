@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function About() {
   return (
-    <section id="about" className="bg-ink-900 py-14 md:py-16">
+    <section id="about" className="bg-ink-900 py-14 md:py-16 scroll-mt-16 md:scroll-mt-20">
       <div className="container-fluid">
         <div className="grid gap-10 md:grid-cols-2 md:items-stretch">
           {/* TODO: Replace this placeholder with a real shop interior / counter photo

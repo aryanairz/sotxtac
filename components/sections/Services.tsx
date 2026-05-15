@@ -43,7 +43,7 @@ export default function Services() {
   return (
     <section
       id="services"
-      className="bg-ink-900 py-14 md:py-16 border-t border-white/10"
+      className="bg-ink-900 py-14 md:py-16 border-t border-white/10 scroll-mt-16 md:scroll-mt-20"
     >
       <div className="container-fluid">
         <h2 className="heading-xl text-4xl sm:text-5xl md:text-6xl leading-tight">
