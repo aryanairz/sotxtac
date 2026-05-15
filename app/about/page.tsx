@@ -12,7 +12,7 @@ const values = [
   {
     title: "Integrity",
     description:
-      "We do business the right way — honest pricing, straight answers, and zero pressure.",
+      "We do business the right way with honest pricing, straight answers, and zero pressure.",
   },
   {
     title: "Service",
@@ -43,16 +43,18 @@ export default function AboutPage() {
               and care about the customers walking through the door.
             </p>
             <p>
-              From day one, we've focused on stocking quality products at fair prices —
-              handguns, rifles, shotguns, ammunition, and tactical gear from the brands
+              From day one, we've focused on stocking quality products at fair prices.
+              Handguns, rifles, shotguns, ammunition, and tactical gear from the brands
               you already trust. We don't push inventory you don't need or talk down to
               first-time buyers. We treat every customer the way we'd want to be treated.
             </p>
             <p>
-              Beyond the counter, we offer FFL transfers, Texas License to Carry classes
-              taught by certified instructors, and gunsmithing services for everything
-              from routine maintenance to specialized modifications. If you can't find
-              what you're looking for, ask — chances are good we can get it.
+              Beyond the counter, we offer FFL transfers, gunsmithing services for
+              everything from routine maintenance to specialized modifications, and as
+              a licensed NFA dealer we handle suppressors, full-auto, and short-barrel
+              rifle transfers. Our 20-lane indoor range is climate-controlled and rated
+              for .50 caliber, with automatic target retrieval out to 25 yards. If you
+              can't find what you're looking for, ask. Chances are good we can get it.
             </p>
             <p>
               Stop in, meet the team, and see for yourself why so many in McAllen and
@@ -74,43 +76,6 @@ export default function AboutPage() {
             <span className="absolute bottom-4 left-4 font-display uppercase tracking-widest text-[10px] text-muted">
               Shop Photo Coming Soon
             </span>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-ink py-14 md:py-16 border-t border-white/10">
-        <div className="container-fluid">
-          <h2 className="heading-xl text-4xl sm:text-5xl md:text-6xl leading-tight">
-            Meet The Owner
-          </h2>
-
-          <div className="mt-8 grid gap-10 md:grid-cols-[1fr_2fr] md:items-start">
-            <div className="relative aspect-square w-full max-w-md overflow-hidden bg-ink-900 border border-ink-700">
-              {/* TODO: Replace with photo of Luis Morales */}
-              <div className="absolute inset-0 flex items-center justify-center text-muted text-xs uppercase tracking-widest">
-                Photo Coming Soon
-              </div>
-            </div>
-            <div className="space-y-5 text-base text-white/80 leading-relaxed">
-              <div>
-                <h3 className="heading-xl text-2xl tracking-wider">Luis Morales</h3>
-                <p className="mt-1 font-display uppercase tracking-widest text-xs text-accent">
-                  Owner
-                </p>
-              </div>
-              <p>
-                {/* TODO: Replace with Luis's bio. */}
-                Luis founded South Texas Tactical to bring a knowledgeable, no-pressure
-                firearms experience to the Rio Grande Valley. With years of experience
-                behind the counter and on the range, he's built the shop around the same
-                values he expects from his team: honesty, respect, and a genuine commitment
-                to helping customers find the right tools for their needs.
-              </p>
-              <p>
-                When he's not at the shop, you'll find him at the range or supporting local
-                events across McAllen and the surrounding community.
-              </p>
-            </div>
           </div>
         </div>
       </section>
